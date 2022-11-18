@@ -1,9 +1,9 @@
 ## CI
 
-The CI job is responsible for joining two different workflows.
+The CI workflow is responsible for combining two different workflows.
 
-- [CI_CHECK]
-- [CI_Build]
+- CI_CHECK: That runs unit test and scans the code for bugs and vulnerabiltiies.
+- CI_BUILD: That builds the image and then scan it for vulnerabilities and missconfigurations.
 
 Each workflow works separatelly, but for policy enforcement these workflows works are as a single one.
 
